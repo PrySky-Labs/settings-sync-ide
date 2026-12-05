@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "settings-sync-ide": {
+      "command": "agy-node",
+      "args": [
+        "mcp/server.js"
+      ]
+    }
+  }
+}

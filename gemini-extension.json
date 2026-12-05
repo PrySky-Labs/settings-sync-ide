@@ -1,0 +1,14 @@
+{
+  "name": "settings-sync-ide",
+  "version": "1.1.9",
+  "description": "IDE & AI Rules Sync — 100% local cross-agent instruction sync (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, Copilot) and IDE profile detector with automatic backups. (by PrySky Labs).",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "settings-sync-ide": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/mcp/server.js"
+      ]
+    }
+  }
+}

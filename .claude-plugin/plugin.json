@@ -1,0 +1,20 @@
+{
+  "name": "settings-sync-ide",
+  "description": "Claude Code Rules & IDE Sync — 100% local cross-agent instruction sync (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, Copilot) and IDE profile detector with automatic backups.",
+  "version": "1.1.9",
+  "author": {
+    "name": "PrySky Labs",
+    "url": "https://prysky.com"
+  },
+  "homepage": "https://prysky.com",
+  "repository": "https://github.com/PrySky-Labs/settings-sync-ide",
+  "license": "MIT",
+  "mcpServers": {
+    "settings-sync-ide": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp/server.js"
+      ]
+    }
+  }
+}

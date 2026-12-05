@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.PrySky-Labs/settings-sync-ide",
+  "title": "Cross-IDE & AI Rules Sync",
+  "description": "Local AI agent rules sync (CLAUDE.md, AGENTS.md, GEMINI.md, Cursor) & IDE sync.",
+  "version": "1.1.9",
+  "websiteUrl": "https://prysky.com",
+  "repository": {
+    "url": "https://github.com/PrySky-Labs/settings-sync-ide",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/PrySky-Labs/settings-sync-ide/releases/download/v1.1.9/settings-sync-ide.mcpb",
+      "version": "1.1.9",
+      "fileSha256": "37da2e4186df24ec36c92e4d544dacb483ecf4a809b1ee27108bb72125ec058e",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "settings-sync-ide": {
+      "command": "node",
+      "args": [
+        "mcp/server.js"
+      ]
+    }
+  }
+}
