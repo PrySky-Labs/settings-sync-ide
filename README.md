@@ -5,4 +5,4 @@
 ## Features
 - **Cross-Agent Rules Sync (`ide_sync_copy_rules`):** Keeps project rules aligned across Claude Code, Antigravity, Gemini CLI, Cursor, Codex, and GitHub Copilot with automatic `.bak` backups.
 - **Local IDE Discovery (`ide_sync_detect_ides`):** Detects installed profiles across VS Code, Cursor, Antigravity, Windsurf, Trae, Kiro, and VSCodium.
-- **Full 1-Click Extension & Shortcut Migration:** Pair with the IDE extension on [Open VSX](https://open-vsx.org/extension/PRYSKY-Studio/settings-sync-ide) & [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.settings-sync-ide).
+- **Full Guides & Overview:** Step-by-step documentation at **[prysky.com](https://prysky.com)**.

@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "prysky-labs",
-  "description": "PrySky Labs plugins for Claude Code — Claude Code Rules & IDE Sync.",
+  "description": "IDE & AI Rules Sync by PrySky Labs — 100% local cross-agent instruction synchronizer.",
   "owner": {
     "name": "PrySky Labs",
     "url": "https://prysky.com"
@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "settings-sync-ide",
-      "description": "Claude Code Rules & IDE Sync — 100% local cross-agent instruction sync (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, Copilot) and IDE profile detector with automatic backups.",
+      "description": "IDE & AI Rules Sync — 100% local cross-agent instruction sync (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, Copilot) and IDE profile detector with automatic backups.",
       "version": "1.1.9",
       "author": {
         "name": "PrySky Labs",

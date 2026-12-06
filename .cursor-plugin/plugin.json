@@ -1,6 +1,6 @@
 {
   "name": "settings-sync-ide",
-  "displayName": "Cursor Rules & IDE Sync",
+  "displayName": "IDE & AI Rules Sync",
   "description": "100% local cross-agent instruction sync (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, Copilot) and IDE profile detector with automatic backups.",
   "version": "1.1.9",
   "author": {

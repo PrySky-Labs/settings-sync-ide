@@ -1,6 +1,6 @@
 {
   "name": "settings-sync-ide",
-  "displayName": "Antigravity Rules & IDE Sync",
+  "displayName": "IDE & AI Rules Sync",
   "version": "1.1.9",
   "description": "100% local cross-agent instruction sync (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, Copilot) and IDE profile detector with automatic backups.",
   "logo": "assets/logo.svg",

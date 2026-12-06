@@ -1,6 +1,6 @@
 {
   "name": "settings-sync-ide",
-  "description": "Claude Code Rules & IDE Sync — 100% local cross-agent instruction sync (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, Copilot) and IDE profile detector with automatic backups.",
+  "description": "IDE & AI Rules Sync — 100% local cross-agent instruction sync (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, Copilot) and IDE profile detector with automatic backups.",
   "version": "1.1.9",
   "author": {
     "name": "PrySky Labs",
