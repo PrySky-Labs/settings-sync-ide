@@ -1,23 +1,23 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.PrySky-Labs/settings-sync-ide",
-  "title": "IDE & AI Rules Sync",
-  "description": "Local AI agent rules sync (CLAUDE.md, AGENTS.md, GEMINI.md, Cursor) & IDE sync.",
-  "version": "1.1.10",
-  "websiteUrl": "https://prysky.com",
-  "repository": {
-    "url": "https://github.com/PrySky-Labs/settings-sync-ide",
-    "source": "github"
-  },
-  "packages": [
-    {
-      "registryType": "mcpb",
-      "identifier": "https://github.com/PrySky-Labs/settings-sync-ide/releases/download/v1.1.10/settings-sync-ide.mcpb",
-      "version": "1.1.10",
-      "fileSha256": "ce3528b4acddf8cba3d6c1a5ae9f3186c1b44e07ceb1c61991b7e250d3c1b8b9",
-      "transport": {
-        "type": "stdio"
-      }
-    }
-  ]
+    "$schema":  "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name":  "io.github.PrySky-Labs/settings-sync-ide",
+    "title":  "IDE \u0026 AI Rules Sync",
+    "description":  "Local AI agent rules sync (CLAUDE.md, AGENTS.md, GEMINI.md, Cursor) \u0026 IDE sync.",
+    "version":  "1.1.11",
+    "websiteUrl":  "https://prysky.com",
+    "repository":  {
+                       "url":  "https://github.com/PrySky-Labs/settings-sync-ide",
+                       "source":  "github"
+                   },
+    "packages":  [
+                     {
+                         "registryType":  "mcpb",
+                         "identifier":  "https://github.com/PrySky-Labs/settings-sync-ide/releases/download/v1.1.11/settings-sync-ide.mcpb",
+                         "version":  "1.1.11",
+                         "fileSha256":  "72d9e98a695d2a253d10c1c561b872c999c969cea6126c12b86fa12c141b3f91",
+                         "transport":  {
+                                           "type":  "stdio"
+                                       }
+                     }
+                 ]
 }

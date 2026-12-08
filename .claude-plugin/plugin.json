@@ -1,7 +1,7 @@
 {
   "name": "settings-sync-ide",
   "description": "IDE & AI Rules Sync — 100% local cross-agent instruction sync (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, Copilot) and IDE profile detector with automatic backups.",
-  "version": "1.1.10",
+  "version": "1.1.11",
   "author": {
     "name": "PrySky Labs",
     "url": "https://prysky.com"

@@ -1,6 +1,6 @@
 {
   "name": "@prysky-labs/settings-sync-ide",
-  "version": "1.1.10",
+  "version": "1.1.11",
   "description": "100% local cross-agent instruction sync (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, Copilot) and IDE profile detector with automatic backups.",
   "license": "MIT",
   "author": {

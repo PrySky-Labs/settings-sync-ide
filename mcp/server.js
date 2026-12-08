@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 const core = require('../lib/sync-core');
-const SERVER_INFO = { name: 'settings-sync-ide', version: '1.1.9' };
+const SERVER_INFO = { name: 'settings-sync-ide', version: '1.1.11' };
 const TOOLS = [
   {
     name: 'ide_sync_inspect_rules',

@@ -1,7 +1,7 @@
 {
   "name": "settings-sync-ide",
   "displayName": "IDE & AI Rules Sync",
-  "version": "1.1.10",
+  "version": "1.1.11",
   "description": "100% local cross-agent instruction sync (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, Copilot) and IDE profile detector with automatic backups.",
   "logo": "assets/logo.svg",
   "author": {
