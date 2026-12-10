@@ -4,7 +4,7 @@
     "title":  "IDE \u0026 AI Rules Sync",
     "description":  "Local AI agent rules sync (CLAUDE.md, AGENTS.md, GEMINI.md, Cursor) \u0026 IDE sync.",
     "version":  "1.1.11",
-    "websiteUrl":  "https://prysky.com",
+    "websiteUrl":  "https://prysky.com/extensions/ide-settings-sync/",
     "repository":  {
                        "url":  "https://github.com/PrySky-Labs/settings-sync-ide",
                        "source":  "github"

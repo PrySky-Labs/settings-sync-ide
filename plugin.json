@@ -8,7 +8,7 @@
     "name": "PrySky Labs",
     "url": "https://prysky.com"
   },
-  "homepage": "https://prysky.com",
+  "homepage": "https://prysky.com/extensions/ide-settings-sync/",
   "repository": "https://github.com/PrySky-Labs/settings-sync-ide",
   "suggestedPrompts": [
     "Check which AI agent instruction files exist in this project and keep them in sync",

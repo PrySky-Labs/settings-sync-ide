@@ -2,7 +2,7 @@
 
 ![IDE Settings Sync Demo](https://raw.githubusercontent.com/alter7/alter7/main/ide-settings-sync-demo.gif)
 
-*[Full product overview & documentation at **prysky.com**](https://prysky.com)*
+*[Full product overview & documentation at **prysky.com/extensions/ide-settings-sync/**](https://prysky.com/extensions/ide-settings-sync/)*
 
 ---
 
@@ -47,4 +47,4 @@ gemini extensions install https://github.com/PrySky-Labs/settings-sync-ide
 ## Features
 - **Cross-Agent Rules Sync (`ide_sync_copy_rules`):** Keeps project rules aligned across Claude Code, Antigravity, Gemini CLI, Cursor / Grok Build, Codex, and GitHub Copilot with automatic `.bak` backups.
 - **Local IDE Discovery (`ide_sync_detect_ides`):** Detects installed profiles across VS Code, Cursor, Grok Build, Antigravity, Windsurf, Trae, Kiro, and VSCodium.
-- **Full Guides & Overview:** Step-by-step documentation at **[prysky.com](https://prysky.com)**.
+- **Full Guides & Overview:** Step-by-step documentation at **[prysky.com/extensions/ide-settings-sync/](https://prysky.com/extensions/ide-settings-sync/)**.

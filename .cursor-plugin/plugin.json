@@ -7,7 +7,7 @@
     "name": "PrySky Labs",
     "url": "https://prysky.com"
   },
-  "homepage": "https://prysky.com",
+  "homepage": "https://prysky.com/extensions/ide-settings-sync/",
   "repository": "https://github.com/PrySky-Labs/settings-sync-ide",
   "license": "MIT",
   "logo": "assets/logo.svg",
